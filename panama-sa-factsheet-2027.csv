@@ -1,0 +1,64 @@
+section,item,value,source
+key_fact,Company type,"Sociedad anónima (S.A.), a corporation limited by shares",Law 32 of 1927
+key_fact,Registry,Public Registry of Panama (Registro Público),Law 32 of 1927
+key_fact,Directors,"At least three, of any nationality, living anywhere. Their names are public",Law 32 of 1927
+key_fact,Officers,"President, secretary and treasurer",Law 32 of 1927
+key_fact,Shareholders,One is enough. Shareholder names aren't filed at the Public Registry,Law 32 of 1927
+key_fact,Share capital,"No minimum paid-up capital. US$10,000 authorised is the standard figure",Law 32 of 1927
+key_fact,Bearer shares,Allowed only when the certificates are lodged with an authorised custodian,Law 47 of 2013
+key_fact,Resident agent,Required. Must be a lawyer or law firm in Panama,Law 32 of 1927
+key_fact,Beneficial owners,Recorded by the resident agent in a private register run by the Superintendency of Non-Financial Subjects. Authorities can see it and the public can't,Law 129 of 2020
+key_fact,Accounting records,"Kept for at least five years, with the records or a copy given to the resident agent every year","Law 52 of 2016, amended by Law 254 of 2021"
+key_fact,Tax basis,Territorial. Panama taxes income earned in Panama,"Fiscal Code, Article 694"
+key_fact,Substance rule,"From the 2027 tax year, for group companies with passive income from abroad",Law 526 of 2026
+key_fact,Currency,"US dollar, which is legal tender in Panama",
+key_fact,Shareholder and board meetings,Can be held anywhere in the world,Law 32 of 1927
+cost_usd,"Formation, year one (Liberty Mundo price)",2495,Liberty Mundo
+cost_usd,Annual renewal from year two (Liberty Mundo price),1195,Liberty Mundo
+cost_usd,Five years of ownership,7275,Liberty Mundo
+pillar_score_out_of_10,Asset protection,7,Liberty Mundo Offshore Company Index 2027
+pillar_score_out_of_10,Privacy,9,Liberty Mundo Offshore Company Index 2027
+pillar_score_out_of_10,Tax,9,Liberty Mundo Offshore Company Index 2027
+pillar_score_out_of_10,Bankability,6,Liberty Mundo Offshore Company Index 2027
+pillar_score_out_of_10,Reputation,6,Liberty Mundo Offshore Company Index 2027
+pillar_score_out_of_10,Running ease,7,Liberty Mundo Offshore Company Index 2027
+pillar_score_out_of_10,Holding fit,8,Liberty Mundo Offshore Company Index 2027
+pillar_score_out_of_10,Cost and speed,7,Liberty Mundo Offshore Company Index 2027
+purpose_rank_of_71,Overall,1,Liberty Mundo Offshore Company Index 2027
+purpose_score_out_of_100,Overall,73.0,Liberty Mundo Offshore Company Index 2027
+purpose_rank_of_71,Asset protection,3,Liberty Mundo Offshore Company Index 2027
+purpose_score_out_of_100,Asset protection,73.0,Liberty Mundo Offshore Company Index 2027
+purpose_rank_of_71,Privacy,2,Liberty Mundo Offshore Company Index 2027
+purpose_score_out_of_100,Privacy,79.5,Liberty Mundo Offshore Company Index 2027
+purpose_rank_of_71,Holding company,3,Liberty Mundo Offshore Company Index 2027
+purpose_score_out_of_100,Holding company,76.0,Liberty Mundo Offshore Company Index 2027
+purpose_rank_of_71,E-commerce,5,Liberty Mundo Offshore Company Index 2027
+purpose_score_out_of_100,E-commerce,70.0,Liberty Mundo Offshore Company Index 2027
+purpose_rank_of_71,Crypto,2,Liberty Mundo Offshore Company Index 2027
+purpose_score_out_of_100,Crypto,76.5,Liberty Mundo Offshore Company Index 2027
+purpose_rank_of_71,Consulting,1,Liberty Mundo Offshore Company Index 2027
+purpose_score_out_of_100,Consulting,73.0,Liberty Mundo Offshore Company Index 2027
+purpose_rank_of_71,Lowest running cost,4,Liberty Mundo Offshore Company Index 2027
+purpose_score_out_of_100,Lowest running cost,72.5,Liberty Mundo Offshore Company Index 2027
+regulatory_status,EU tax list,"Annex II. The EU Council took Panama off its list of non-cooperative jurisdictions (Annex I) on 9 October 2026, after more than six years on it. Panama now sits on Annex II, the watch list, while the Global Forum reviews how it exchanges tax information on request. The EU revises the list twice a year, usually in February and October.","Council of the EU, 9 October 2026"
+regulatory_status,FATF grey list,Not listed. The FATF removed Panama from its list of jurisdictions under increased monitoring on 27 October 2023. Panama had been on it since June 2019.,"FATF, 27 October 2023"
+regulatory_status,Tax information exchange,CRS and FATCA. Panama exchanges financial account information under the OECD's Common Reporting Standard and has a FATCA agreement with the United States.,OECD Common Reporting Standard; FATCA agreement
+timeline,1927,Law 32 creates the Panama corporation.,
+timeline,1995,Law 25 creates the private interest foundation.,
+timeline,2013,Law 47 puts bearer shares into custody.,
+timeline,2016,Law 52 requires offshore companies to keep accounting records.,
+timeline,June 2019,The FATF puts Panama on its grey list.,
+timeline,February 2020,The EU adds Panama to Annex I.,
+timeline,March 2020,Law 129 creates the private beneficial owner register.,
+timeline,November 2021,Law 254 tightens the records and register rules.,
+timeline,October 2023,The FATF takes Panama off its grey list.,
+timeline,May 2026,Law 526 adds substance rules for group companies with passive income from abroad.,
+timeline,October 2026,The EU moves Panama from Annex I to Annex II.,
+law,"Law 32 of 1927, the Corporation Law","The statute every Panama S.A. is formed under. It sets the rules on directors, officers, shares and the resident agent.",Gaceta Oficial of Panama
+law,"Fiscal Code, Article 694",The territorial tax rule. Income earned in Panama is taxed in Panama and income earned elsewhere isn't.,Gaceta Oficial of Panama
+law,"Law 25 of 1995, Private Interest Foundations","Creates the Panama foundation, a legal entity with no owners that holds assets for named beneficiaries. It's often used to hold the shares of an S.A.",Gaceta Oficial of Panama
+law,"Law 47 of 2013, custody of bearer shares",Ended anonymous bearer shares in practice. Bearer certificates now have to sit with an authorised custodian who knows who owns them.,Gaceta Oficial of Panama
+law,"Law 52 of 2016, accounting records",Requires companies that operate outside Panama to keep accounting records and the documents behind them.,Gaceta Oficial of Panama
+law,"Law 129 of 2020, beneficial owner register",Creates the private register of beneficial owners. Resident agents file the details and only the authorities can see them.,Gaceta Oficial of Panama
+law,Law 254 of 2021,"Amended the two laws above. Companies now give their accounting records, or a copy, to the resident agent every year.",Gaceta Oficial of Panama
+law,"Law 526 of 2026, economic substance","Adds substance rules to the Fiscal Code for group companies with passive income from abroad, starting with the 2027 tax year.",Gaceta Oficial of Panama
